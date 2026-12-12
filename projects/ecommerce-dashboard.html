@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="An interactive Power BI dashboard that helps stakeholders monitor revenue, understand product and category performance, and explore sales trends.">
+    <title>E-Commerce Sales Dashboard — Aayush Tyagi</title>
+    <link rel="stylesheet" href="../css/case.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <header><a href="../index.html">Aayush<span>.</span></a><a href="../index.html#work">← All projects</a></header>
+      <main>
+        <section class="hero">
+          <p class="kicker">CASE STUDY 02 / BUSINESS INTELLIGENCE</p>
+          <h1>E-commerce sales,<br><em>in perspective.</em></h1>
+          <p class="lead">An interactive Power BI dashboard designed to help stakeholders monitor revenue, understand product and category performance, and explore sales trends.</p>
+          <div class="tags"><span>Power BI</span><span>Excel</span><span>DAX</span><span>Data modelling</span></div>
+        </section>
+        <div class="body">
+          <aside>THE PROJECT<a href="#problem">01 — Business problem</a><a href="#build">02 — Build process</a><a href="#insights">03 — Insights</a><a href="#value">04 — Business value</a></aside>
+          <article>
+            <section id="problem">
+              <h2>The business problem</h2>
+              <p>E-commerce operations generate large volumes of sales data, but raw transaction records do not always provide a clear view of performance. This dashboard was designed to answer: which products and categories drive revenue, how sales change over time, where underperformance exists, and what deserves attention.</p>
+            </section>
+            <section id="build">
+              <h2>How I built it</h2>
+              <ol>
+                <li><b>Data preparation in Excel:</b> handled missing values, removed duplicates, standardised date formats and prepared a clean tabular dataset.</li>
+                <li><b>Data modelling in Power BI:</b> imported the prepared data and established relationships between sales, product and customer tables.</li>
+                <li><b>DAX measures:</b> created core metrics for revenue, orders and average order value.</li>
+                <li><b>Dashboard design:</b> built KPI cards, a monthly revenue trend, top 10 products by revenue, category mix, region/segment slicers and category-to-product drill-down.</li>
+              </ol>
+              <div class="code"><code>Total Revenue = SUM(Sales[Revenue])<br>Total Orders = COUNTROWS(Sales)<br>Average Order Value = DIVIDE([Total Revenue], [Total Orders])</code></div>
+            </section>
+            <section id="insights">
+              <h2>What the dashboard surfaced</h2>
+              <ul>
+                <li>Top three revenue-generating categories contributed approximately 65% of total sales.</li>
+                <li>Seasonal revenue spikes highlighted potential opportunities for inventory planning.</li>
+                <li>Some product segments showed high order volume but comparatively low revenue.</li>
+                <li>Month-over-month analysis indicated a consistent growth trend in the dataset.</li>
+              </ul>
+            </section>
+            <section id="value">
+              <h2>Business value</h2>
+              <ul>
+                <li>Created a single interactive view for revenue, order and product performance.</li>
+                <li>Enabled non-technical users to explore results through slicers and drill-downs.</li>
+                <li>Centralised KPI calculations in DAX, reducing reliance on repeated manual calculations.</li>
+              </ul>
+            </section>
+          </article>
+        </div>
+      </main>
+      <footer><span>Aayush Tyagi</span><a href="../index.html#work">Back to portfolio ↑</a></footer>
+    </div>
+  </body>
+</html>

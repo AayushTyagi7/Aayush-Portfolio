@@ -1,0 +1,1 @@
+Add your current PDF resume here and name it resume.pdf. The homepage links to assets/resume.pdf.

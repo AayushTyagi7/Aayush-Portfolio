@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="An exploratory analysis of 7,043 telecom customers to understand churn behaviour, identify high-risk segments and quantify monthly revenue exposure.">
+    <title>Customer Churn Analysis — Aayush Tyagi</title>
+    <link rel="stylesheet" href="../css/case.css">
+  </head>
+  <body>
+    <div class="wrap">
+      <header><a href="../index.html">Aayush<span>.</span></a><a href="../index.html#work">← All projects</a></header>
+      <main>
+        <section class="hero">
+          <p class="kicker">CASE STUDY 01 / CUSTOMER ANALYTICS</p>
+          <h1>Customer churn,<br><em>made actionable.</em></h1>
+          <p class="lead">An exploratory analysis of 7,043 telecom customers to understand churn behaviour, identify high-risk segments and quantify the monthly revenue exposure.</p>
+          <div class="tags"><span>Python</span><span>pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Google Colab</span></div>
+        </section>
+        <div class="body">
+          <aside>THE PROJECT<a href="#problem">01 — Business problem</a><a href="#data">02 — Dataset</a><a href="#method">03 — Method</a><a href="#findings">04 — Findings</a><a href="#actions">05 — Recommendations</a></aside>
+          <article>
+            <section id="problem">
+              <h2>The business problem</h2>
+              <p>Customer churn is a major challenge for subscription businesses. The analysis asked three questions: who is churning and why, which customer segments are at highest risk, and what actions could help improve retention?</p>
+            </section>
+            <section id="data">
+              <h2>The dataset</h2>
+              <p>Telco Customer Churn dataset from Kaggle, containing 7,043 customer records and 21 fields including contract type, tenure, monthly charges, internet service and churn status.</p>
+              <p><a href="https://www.kaggle.com/datasets/blastchar/telco-customer-churn" target="_blank" rel="noopener">View dataset on Kaggle ↗</a></p>
+            </section>
+            <section id="method">
+              <h2>How I approached it</h2>
+              <ol>
+                <li><b>Data cleaning:</b> converted TotalCharges to numeric, removed 11 null records, dropped the non-analytical customerID field and encoded Churn as a binary variable.</li>
+                <li><b>Feature engineering:</b> created tenure groups (0–12, 13–24, 25–48 and 49–72 months) to support segment-level comparisons.</li>
+                <li><b>Exploratory analysis:</b> examined overall churn, contract type, tenure, monthly charges, internet service and correlations across numeric fields.</li>
+                <li><b>Revenue impact:</b> calculated monthly revenue associated with churned customers as the sum of their monthly charges, and framed churn as a commercial risk, not only a customer metric.</li>
+                <li><b>Communication:</b> annotated the contract comparison chart to make the gap between contract types clear to non-technical stakeholders.</li>
+              </ol>
+              <div class="note">The notebook was developed in Google Colab. The analysis is descriptive and identifies associations; it does not establish causation.</div>
+            </section>
+            <section id="findings">
+              <h2>What stood out</h2>
+              <div class="metrics">
+                <div><b>~26%</b><small>overall churn rate</small></div>
+                <div><b>~43%</b><small>month-to-month churn</small></div>
+                <div><b>~3%</b><small>two-year contract churn</small></div>
+                <div><b>~$139K</b><small>monthly revenue associated with churned customers</small></div>
+              </div>
+              <ul>
+                <li>Month-to-month customers churned at roughly 15 times the rate of two-year contract customers.</li>
+                <li>Customers in their first 12 months represented the highest-risk tenure segment.</li>
+                <li>Churned customers paid approximately $13 more per month on average than retained customers.</li>
+                <li>Customers without tech support or online security showed materially higher churn.</li>
+              </ul>
+            </section>
+            <section id="actions">
+              <h2>Business recommendations</h2>
+              <ol>
+                <li>Test incentives that encourage month-to-month customers to move to longer contracts.</li>
+                <li>Prioritise early-tenure retention journeys during the first 12 months.</li>
+                <li>Evaluate bundling tech support and online security to improve perceived value.</li>
+                <li>Prioritise retention outreach using both churn propensity indicators and monthly revenue exposure.</li>
+              </ol>
+            </section>
+            <section>
+              <h2>Notebook & source</h2>
+              <p><a href="https://colab.research.google.com/drive/1MdhLGg_NFGKCwlISZXHoMsu-9d58MZah?usp=sharing" target="_blank" rel="noopener">Open the Google Colab notebook ↗</a></p>
+            </section>
+          </article>
+        </div>
+      </main>
+      <footer><span>Aayush Tyagi</span><a href="../index.html#work">Back to portfolio ↑</a></footer>
+    </div>
+  </body>
+</html>
